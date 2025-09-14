@@ -1,23 +1,24 @@
 operators = input("What operators do u wanna use?(+ - * /): ")
-szam1 = int(input("Adj meg egy számot!: "))
-szam2 = int(input("Adj meg egy számot!: "))
+num1 = int(input("Give a number!: "))
+num2 = int(input("Give a number!: "))
 
-#össze adás#
+#+#
 if operators == "+":
-    total = szam1 + szam2
-    print(f"A 2 szám összege: {total}")
-#kivonas#
+    total = num1 + num2
+    print(f"The 2 number equal: {total}")
+#-#
 elif operators == "-":
-    kivonas = szam1 - szam2
-    print(f"A 2 szám különbsége: {kivonas}")
-#szorzas#
+    kivonas = num1 - num2
+    print(f"The 2 number equal: {kivonas}")
+#multiply#
 elif operators == "*":
-    szorzas = szam1 * szam2
-    print(f"A 2 szám szorzata: {szorzas}")
-#osztas#
+    szorzas = num1 * num2
+    print(f"The 2 number equal: {szorzas}")
+#divide#
 elif operators == "/":
-    osztas = szam1 * szam2
-    print(f"A 2 szám osztása: {osztas}")
-#ha nem ezt hasznaljak#
+    osztas = num1 * num2
+    print(f"The 2 number equal: {osztas}")
+#if not using any of it#
 else:
     print("Use +, -, *, / only!")
+
